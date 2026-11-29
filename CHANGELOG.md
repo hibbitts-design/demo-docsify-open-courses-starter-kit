@@ -1,7 +1,7 @@
 # Changelog
 
-## [v1.0.2](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.0.2)
-### XX/XX/2026
+## [v1.1.0](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.1.0)
+### 11/29/2026
 
 **New:**
 * Card list in rows: `card-list-rows` shows one card per row, for cards without images, such as a guide's sections
