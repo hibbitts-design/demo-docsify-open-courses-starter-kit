@@ -1,7 +1,7 @@
 # Changelog
 
-## [v1.0.2](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.0.2)
-### XX/XX/2026
+## [v1.1.0](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.1.0)
+### 11/29/2026
 
 **New:**
 * Card list in rows: `card-list-rows` shows one card per row, for cards without images, such as a guide's sections
@@ -24,6 +24,9 @@
 * Badges have WCAG AA contrast: the default background is a little darker
 * Previous/Next no longer briefly shows the new page partway down before it scrolls to the top
 * Updated ReadMe with how to use simple text cards for the Courses page
+
+**Bugfix:**
+* Cards in a list are the same height in each row, even when one has fewer parts (such as no subtitle)
 
 ## [v1.0.1](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.0.1)
 ### 11/17/2026
