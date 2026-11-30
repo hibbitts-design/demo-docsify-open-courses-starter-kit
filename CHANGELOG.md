@@ -1,5 +1,11 @@
 # Changelog
 
+## [v1.1.1](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.1.1)
+### 11/30/2026
+
+**Improved:**
+* Embedly cards follow the site's light or dark setting (Light, Auto or Dark), instead of always showing light
+
 ## [v1.1.0](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.1.0)
 ### 11/29/2026
 
