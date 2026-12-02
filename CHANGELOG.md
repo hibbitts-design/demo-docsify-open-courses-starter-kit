@@ -1,5 +1,17 @@
 # Changelog
 
+## [v1.2.4](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.4)
+### XX/XX/2026
+
+**Improved:**
+* Preview cards have a title for screen readers
+
+## [v1.2.3](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.3)
+### 12/02/2026
+
+**Improved:**
+* The Continue where you left off link starts off, as students go by the week – uncomment its line in `docs/index.html` to turn it on
+
 ## [v1.2.2](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.2)
 ### 12/02/2026
 
