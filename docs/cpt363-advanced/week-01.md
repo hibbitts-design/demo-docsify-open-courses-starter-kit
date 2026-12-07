@@ -1,8 +1,8 @@
 # Week 1 (May 9 - 15)
 
-![SFU Academic Quadrangle](images/10610701655_c57e2dc536_o.jpg ':class=banner-image')
+![UX - User Experience](images/12650723674_d5c85af332_k.jpg ':class=banner-image')
 
-<small>Photo: [Julian Schüngel, Flickr.com](https://www.flickr.com/photos/medevac71/10610701655/)</small>
+<small>Photo: [James Royal-Lawson, Flickr.com](https://www.flickr.com/photos/beantin/12650723674/)</small>
 
 ## **What is usability and user experience design?**
 
@@ -35,7 +35,7 @@
 
 ### Recommended Reading  
 
-<a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="https://usabilitygeek.com/guerrilla-usability-testing-how-to/">https://usabilitygeek.com/guerrilla-usability-testing-how-to/</a>
+<a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="https://www.nngroup.com/articles/usability-101-introduction-to-usability/">Usability 101: Introduction to Usability</a>
 
 * Garrett, J. J. (2011). *The Elements of User Experience: User-Centered Design for the Web and Beyond* (2nd ed.). New Riders.
 * Usability Geek. *Guerrilla Usability Testing: How To Introduce It In Your Next UX Project*. [usabilitygeek.com](https://usabilitygeek.com/guerrilla-usability-testing-how-to/)
