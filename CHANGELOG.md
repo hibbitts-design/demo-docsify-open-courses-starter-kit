@@ -1,7 +1,10 @@
 # Changelog
 
 ## [v1.2.7](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.7)
-### XX/XX/2026
+### 12/09/2026
+
+**New:**
+* Card images on the left in rows (`card-images-side` with `card-list-rows`), as in Grav Open Publishing Space
 
 **Improved:**
 * Each course shows Weeks 1 to 9 in its sidebar and links them in the Schedule, and Week 1's banner is the Docsify Open Course Starter Kit's
@@ -11,6 +14,9 @@
 * Week 1's Recommended Reading is Usability 101, as in its Schedule, and the Week 2 and Week 5 banner credits keep the photographer's name without a link, as the photos are no longer on Flickr
 * The README's This Week box and badge examples match the course's Week 4 topic and reminder days
 * An icon inside a heading link, such as the calendar before each week in the Schedule, keeps the text colour like the other icons
+
+**Bugfix:**
+* The Warning callout shows its icon again, which Docsify 5.1.0 left blank
 
 ## [v1.2.6](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.6)
 ### 12/07/2026
