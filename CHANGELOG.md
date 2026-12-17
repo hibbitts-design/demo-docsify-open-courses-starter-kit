@@ -1,5 +1,17 @@
 # Changelog
 
+## [v1.2.16](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.16)
+### 12/18/2026
+
+**New:**
+* `card-icons-above` keeps a card's icon on its own line above the title, a little larger, and the ReadMe documents it and `card-titles-plain`
+* CPT363-1 and CPT363-2 have a Modules page that shows every module on a card, with its full title, a short description and its week
+
+**Improved:**
+* A card's icon sits beside the title, centred on its first line, and a long title wraps under its first word, not under the icon
+* In a list of one card per row, a label such as Section 1 shows just below an icon title
+* Secondary and rounded buttons, the sticky Previous/Next bar on phones and the Edit this Page link now also work with the Docsify core theme
+
 ## [v1.2.15](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.15)
 ### 12/18/2026
 
