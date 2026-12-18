@@ -1,5 +1,11 @@
 # Changelog
 
+## [v1.2.18](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.18)
+### XX/XX/2026
+
+**Improved:**
+* The home page has a Use this Template on GitHub button, as in the other Starter Kits
+
 ## [v1.2.17](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.17)
 ### 12/18/2026
 
