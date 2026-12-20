@@ -1,9 +1,13 @@
 # Changelog
 
 ## [v1.2.18](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.18)
-### XX/XX/2026
+### 12/20/2026
+
+**New:**
+* Sites follow each reader's light or dark setting (Auto) by default, as Docsify-This templates and Docsify Site Starter sites do – comment out the Core Dark line in `docs/index.html` for light only
 
 **Improved:**
+* Pages embedded in an LMS (`?embedded=true`) are light, as most LMSs are, even when the site follows each reader's light or dark setting – add `&dark-mode=auto` for an LMS with a dark mode
 * The home page has a Use this Template on GitHub button, as in the other Starter Kits
 
 ## [v1.2.17](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.17)
