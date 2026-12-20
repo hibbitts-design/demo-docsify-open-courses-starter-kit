@@ -1,5 +1,11 @@
 # Changelog
 
+## [v1.2.19](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.19)
+### XX/XX/2026
+
+**Improved:**
+* Pages embedded in an LMS also keep their light link colours, with the dark colour examples in theme.css and custom.css now set to skip them
+
 ## [v1.2.18](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.18)
 ### 12/20/2026
 
