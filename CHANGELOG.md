@@ -1,5 +1,11 @@
 # Changelog
 
+## [v1.2.21](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.21)
+### 12/22/2026
+
+**New:**
+* Font Awesome 7.3.1 (was 6.6.0), with its newer icons such as Internet Archive (`:fab fa-internet-archive:`)
+
 ## [v1.2.20](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.20)
 ### 12/22/2026
 
