@@ -1,5 +1,11 @@
 # Changelog
 
+## [v1.2.22](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.22)
+### XX/XX/2027
+
+**New:**
+* The Continue where you left off link can show on the Modules page instead, as a Last viewed link to the last module opened (the `page` and `remember` settings)
+
 ## [v1.2.21](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.21)
 ### 12/22/2026
 
